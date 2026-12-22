@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mpesa Fee Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="calculator-card">
+        <h1>M-pesa Fee Calculator</h1>
+        <div class="input-group">
+            <label for="transaction-type">Transaction Type</label>
+                <select id="transaction-type">
+                    <option value="send">Send to M-pesa user</option>
+                    <option value="withdraw">Withdraw at M-pesa agent</option>
+                    <option value="other">Send to other networks</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <label for="amount">Amount (KES)</label>
+                <input type="number" id="amount" placeholder="10000" min="1">
+                </div>
+                <section class="results">
+                    <div class="results-row">
+                    <span>Transaction Fee:</span>
+                    <strong id="fee-display">kes 0</strong>
+                    </div>
+                    <div class="results-row">
+                    <span>Total Needed:</span>
+                    <strong id="total-display">kes 0</strong>
+                    </div>
+                    <div class="results-row">
+                    <span>Receiver Gets:</span>
+                    <strong id="receiver-display">kes 0</strong>
+                    </div>
+                </section>
+
+
+
+                    
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
